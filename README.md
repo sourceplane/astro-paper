@@ -1,5 +1,11 @@
 # astro-paper
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build astro-paper on Orunbase →](https://orunbase.com/baselines/astro-paper/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [AstroPaper](https://github.com/satnaing/astro-paper) template — a
 minimal, responsive, accessible and SEO-friendly Astro blog theme: posts in
 Markdown and MDX with tags, archives and pagination, full-text search with
